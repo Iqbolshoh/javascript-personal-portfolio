@@ -157,3 +157,22 @@
         padding: 0px 20px;
     }
 }
+.contact__form button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.contact__status {
+    max-width: 300px;
+    margin: 10px auto 0;
+    font-size: 14px;
+    min-height: 1em;
+}
+
+.contact__status--success {
+    color: #1e8e3e;
+}
+
+.contact__status--error {
+    color: #d93025;
+}

@@ -1,67 +1,67 @@
 [
     {
         "name": "Social Messenger",
-        "url": "https://messenger.iqbolshoh.uz/",
+        "url": "https://github.com/Iqbolshoh/php-social-messenger",
         "img": "src/images/projects/social-messenger.png",
         "github": "https://github.com/Iqbolshoh/php-social-messenger"
     },
     {
         "name": "UZwritter.uz",
-        "url": "https://uzwritter.uz/",
+        "url": "https://github.com/Iqbolshoh/php-education-management",
         "img": "src/images/projects/letter-edu.png",
-        "github": "https://github.com/Iqbolshoh/letter-edu"
+        "github": "https://github.com/Iqbolshoh/php-education-management"
     },
     {
         "name": "Sam-ecobench.uz",
-        "url": "https://sam-ecobench.uz/",
+        "url": "https://github.com/Iqbolshoh/php-business-website",
         "img": "src/images/projects/sam-ecobench.png",
-        "github": "https://github.com/Iqbolshoh/template-business-website"
+        "github": "https://github.com/Iqbolshoh/php-business-website"
     },
     {
         "name": "Market",
-        "url": "https://market.iqbolshoh.uz/",
+        "url": "https://github.com/Iqbolshoh/php-mysql-marketplace",
         "img": "src/images/projects/market.png",
         "github": "https://github.com/Iqbolshoh/php-mysql-marketplace"
     },
     {
         "name": "English",
-        "url": "https://projects.iqbolshoh.uz/english/",
+        "url": "https://github.com/Iqbolshoh/php-english-platform",
         "img": "src/images/projects/english.png",
-        "github": "https://github.com/Iqbolshoh/website-english-platform"
+        "github": "https://github.com/Iqbolshoh/php-english-platform"
     },
     {
         "name": "Calculator",
-        "url": "https://projects.iqbolshoh.uz/calculator/",
+        "url": "https://github.com/Iqbolshoh/javascript-calculator-website",
         "img": "src/images/projects/calculator.png",
-        "github": "https://github.com/Iqbolshoh/javascript-calculator"
+        "github": "https://github.com/Iqbolshoh/javascript-calculator-website"
     },
     {
         "name": "XO Game",
-        "url": "https://projects.iqbolshoh.uz/xo/",
+        "url": "https://github.com/Iqbolshoh/javascript-xo-game",
         "img": "src/images/projects/xo_game.png",
         "github": "https://github.com/Iqbolshoh/javascript-xo-game"
     },
     {
         "name": "Clock",
-        "url": "https://projects.iqbolshoh.uz/clock/",
+        "url": "https://github.com/Iqbolshoh/javascript-digital-clock",
         "img": "src/images/projects/clock.png",
-        "github": "https://github.com/Iqbolshoh/javascript-clock"
+        "github": "https://github.com/Iqbolshoh/javascript-digital-clock"
     },
     {
         "name": "Timer",
-        "url": "https://projects.iqbolshoh.uz/timer/",
+        "url": "https://github.com/Iqbolshoh/javascript-countdown-timer",
         "img": "src/images/projects/timer.png",
-        "github": "https://github.com/Iqbolshoh/javascript-timer"
+        "github": "https://github.com/Iqbolshoh/javascript-countdown-timer"
     },
     {
         "name": "Slider",
-        "url": "https://projects.iqbolshoh.uz/slider/",
+        "url": "https://github.com/Iqbolshoh/javascript-dynamic-slider",
         "img": "src/images/projects/slider.png",
-        "github": "https://github.com/Iqbolshoh/template-javascript-slider"
+        "github": "https://github.com/Iqbolshoh/javascript-dynamic-slider"
     },
     {
         "name": "Encryption",
-        "url": "https://projects.iqbolshoh.uz/encryption/",
+        "url": "https://github.com/Iqbolshoh/javascript-text-encryption",
         "img": "src/images/projects/encryption.png",
         "github": "https://github.com/Iqbolshoh/javascript-text-encryption"
     },
@@ -69,12 +69,12 @@
         "name": "Travel site",
         "url": "https://travel-samarkand.netlify.app/",
         "img": "src/images/projects/travel_site.png",
-        "github": "https://github.com/Iqbolshoh/website-samarkand-travel"
+        "github": "https://github.com/Iqbolshoh/samarkand-travel-website"
     },
     {
         "name": "Form",
-        "url": "https://projects.iqbolshoh.uz/form/",
+        "url": "https://github.com/Iqbolshoh/html-css-form",
         "img": "src/images/projects/form.png",
-        "github": "https://github.com/Iqbolshoh/template-html-css-form"
+        "github": "https://github.com/Iqbolshoh/html-css-form"
     }
 ]

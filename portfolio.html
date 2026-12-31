@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Iqbolshoh's Personal Web-Site. +998776030033">
-    <meta name="keywords" content="ilhomjonov, iqbolshoh, ikromjonovich, iqbolshoh_777, programmer_777, iqbolshoh dev">
+    <meta name="description" content="Iqbolshoh Ilhomjonov — Full-Stack Web Developer from Samarkand. Projects, background and contacts.">
+    <meta name="keywords" content="ilhomjonov, iqbolshoh, ikromjonovich, iqbolshoh dev, iqbolshoh_dev, full-stack developer, samarkand">
 
     <meta property="og:title" content="Iqbolshoh Ilhomjonov">
-    <meta property="og:description" content="Iqbolshoh's Personal Web-Site. +998776030033">
+    <meta property="og:description" content="Iqbolshoh Ilhomjonov — Full-Stack Web Developer from Samarkand. Projects, background and contacts.">
     <meta property="og:image" content="https://iqbolshoh.uz/images/iqbolshoh1.jpg">
     <meta property="og:image:alt" content="Iqbolshoh Ilhomjonov's profile picture">
     <meta property="og:url" content="https://iqbolshoh.uz/">
@@ -62,9 +62,11 @@
               portfolioLink.href = item.url;
               portfolioLink.classList.add("portfolio-link");
               portfolioLink.target = "_blank";
+              portfolioLink.rel = "noopener";
 
               const imgElement = document.createElement("img");
               imgElement.src = item.img;
+              imgElement.alt = item.name;
               portfolioLink.appendChild(imgElement);
 
               const nameElement = document.createElement("div");
@@ -81,12 +83,16 @@
                 const githubIcon = document.createElement("a");
                 githubIcon.href = item.github;
                 githubIcon.target = "_blank";
+                githubIcon.rel = "noopener";
+                githubIcon.setAttribute("aria-label", `${item.name} on GitHub`);
                 githubIcon.innerHTML = '<i class="fab fa-github"></i>';
                 portfolioIcons.appendChild(githubIcon);
 
                 const downloadIcon = document.createElement("a");
                 downloadIcon.href = `${item.github}/archive/refs/heads/main.zip`;
                 downloadIcon.target = "_blank";
+                downloadIcon.rel = "noopener";
+                downloadIcon.setAttribute("aria-label", `Download ${item.name} source code`);
                 downloadIcon.innerHTML = '<i class="fas fa-download"></i>';
                 portfolioIcons.appendChild(downloadIcon);
               }
