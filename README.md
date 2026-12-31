@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio Website
+# 💼 Personal Portfolio Website
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -7,55 +7,71 @@
 ![No build step](https://img.shields.io/badge/build-none-lightgrey?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-**Personal Portfolio Website** is a clean, multi-page personal site for **Iqbolshoh Ilhomjonov**, a Full-Stack Web Developer from Samarkand. It is written in plain **HTML, CSS and JavaScript** and has five pages: home, about, a portfolio grid loaded from one JSON file, a contact page with a working **EmailJS** form, and a custom 404 page. It has no framework, nothing to install and no build step. Put it on any static web server and it runs.
+A clean, multi-page developer portfolio for **Iqbolshoh Ilhomjonov**, a Full-Stack Web Developer from Samarkand. It is plain **HTML, CSS and JavaScript**: five pages, a project grid built from one JSON file, a contact form that sends real email through **EmailJS**, and a custom 404 page. No framework, no install, no build step.
 
 ![Home page](./screenshots/home.jpg)
 
 ## 📑 Table of Contents
 
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [How to Use](#-how-to-use)
-- [Getting Started](#️-getting-started)
-- [Project Structure](#-project-structure)
-- [Technologies Used](#-technologies-used)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Connect with Me](#-connect-with-me)
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🧭 How to Use](#-how-to-use)
+- [🚀 Getting Started](#-getting-started)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
-## 🚀 Features
+## ✨ Features
 
-- 🏠 **Home page**: a photo, a short introduction, "About me" and "See Projects" buttons, and social icons (GitHub, LinkedIn, Telegram, Instagram, YouTube).
-- 👤 **About page**: a second photo and a short bio.
-- 🗂️ **JSON-driven portfolio**: `portfolio.html` fetches `src/js/projects.json` and builds one card per project. Each card has a preview image, a link, a GitHub icon and a one-click **source download** (`archive/refs/heads/main.zip`). To add a project, add one JSON object.
-- ✉️ **Working contact form**: messages go through [EmailJS](https://www.emailjs.com/), so no backend is needed. The browser checks the required fields, the button changes to "Sending...", and a success or error message appears under the form.
-- 📇 **Direct contacts**: email, phone and GitHub links on the contact page.
-- 🚫 **Custom 404 page**: `.htaccess` sends Apache's 403 and 404 errors to `404.html`.
-- 🔎 **SEO and sharing tags**: a meta description, keywords and Open Graph tags on every page.
-- 📱 **Responsive**: separate layouts for desktop, tablet and phone (breakpoints at 1024, 768 and 480 px, plus smaller ones).
-- 🎨 **One look everywhere**: the Poppins font, a purple (`#7d2ae8`) accent and Font Awesome 6 icons.
+- 🏠 **Home page** with a photo, a short intro, "About me" / "See Projects" buttons and round social icons.
+- 👤 **About page** with a second photo and a short bio.
+- 🗂 **JSON-driven project grid**: `portfolio.html` reads `src/js/projects.json` and draws one card per project, with a preview image, a GitHub link and a one-click source ZIP download.
+- ✉️ **Working contact form** through EmailJS, with no backend: browser validation, a "Sending..." state, and a clear success or error message.
+- 📇 **Direct contacts**: email, phone, Telegram, WhatsApp and GitHub on the contact page.
+- 🚫 **Custom 404 page**, wired up for Apache through `.htaccess`.
+- 🔎 **SEO and sharing**: meta description, keywords and Open Graph tags on every page.
+- 📱 **Responsive** layouts for desktop, tablet and phone.
+- 🎨 **One look everywhere**: Poppins font, a purple `#7d2ae8` accent and Font Awesome 6 icons.
 
-## 👀 Screenshots
+## 📸 Screenshots
+
+### 🖥 Desktop
 
 | Home | About |
 | :---: | :---: |
 | ![Home](./screenshots/home.jpg) | ![About](./screenshots/about.jpg) |
-| **Contact** | **Message sent** |
-| ![Contact](./screenshots/contact.jpg) | ![Contact form after sending](./screenshots/contact-sent.jpg) |
-| **Portfolio** | **404 page** |
-| ![Portfolio](./screenshots/portfolio.jpg) | ![404 page](./screenshots/404.jpg) |
+| **Portfolio grid** | **Card hover** |
+| ![Portfolio](./screenshots/portfolio.jpg) | ![Portfolio card hover](./screenshots/portfolio-hover.jpg) |
+| **404 page** | **Contact page** |
+| ![404 page](./screenshots/404.jpg) | ![Contact](./screenshots/contact.jpg) |
 
-### 📱 Mobile
+### ✉️ Contact form states
 
-| Home | About | Portfolio | Contact | 404 |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/mobile-home.jpg" alt="Mobile home" width="150"> | <img src="./screenshots/mobile-about.jpg" alt="Mobile about" width="150"> | <img src="./screenshots/mobile-portfolio.jpg" alt="Mobile portfolio" width="150"> | <img src="./screenshots/mobile-contact.jpg" alt="Mobile contact" width="150"> | <img src="./screenshots/mobile-404.jpg" alt="Mobile 404" width="150"> |
+| Filling in (invalid email) | Sending... |
+| :---: | :---: |
+| ![Filling in the form](./screenshots/contact-filling.jpg) | ![Sending](./screenshots/contact-sending.jpg) |
+| **Message sent** | **Send failed** |
+| ![Message sent](./screenshots/contact-sent.jpg) | ![Send failed](./screenshots/contact-error.jpg) |
+
+### 📱 Mobile (390 px)
+
+| Home | About | Portfolio | Contact | Sent | 404 |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/mobile-home.jpg" alt="Mobile home" width="130"> | <img src="./screenshots/mobile-about.jpg" alt="Mobile about" width="130"> | <img src="./screenshots/mobile-portfolio.jpg" alt="Mobile portfolio" width="130"> | <img src="./screenshots/mobile-contact.jpg" alt="Mobile contact" width="130"> | <img src="./screenshots/mobile-contact-sent.jpg" alt="Mobile message sent" width="130"> | <img src="./screenshots/mobile-404.jpg" alt="Mobile 404" width="130"> |
+
+### 📟 Tablet (768 px)
+
+| Home | Portfolio | Contact |
+| :---: | :---: | :---: |
+| <img src="./screenshots/tablet-home.jpg" alt="Tablet home" width="220"> | <img src="./screenshots/tablet-portfolio.jpg" alt="Tablet portfolio" width="220"> | <img src="./screenshots/tablet-contact.jpg" alt="Tablet contact" width="220"> |
 
 ## 🧭 How to Use
 
-### Add or change a project
+### ➕ Add a project
 
-Every card on the portfolio page comes from `src/js/projects.json`. To add one, append an object to the array:
+Every card comes from `src/js/projects.json`. Append one object:
 
 ```json
 {
@@ -68,93 +84,62 @@ Every card on the portfolio page comes from `src/js/projects.json`. To add one, 
 
 | Key | Meaning |
 | --- | --- |
-| `name` | Title shown under the preview image |
-| `url` | Where the card opens: a live demo, or the repository if there is no demo |
-| `img` | Preview image in `src/images/projects/`; a 16:9 ratio looks best |
-| `github` | Optional. Adds the GitHub icon and a download link for the `main` branch ZIP |
+| `name` | Title under the preview image |
+| `url` | Where the card opens: a live demo, or the repository |
+| `img` | Preview image in `src/images/projects/` (16:9 looks best) |
+| `github` | Optional: adds the GitHub icon and a `main` branch ZIP download |
 
-Cards appear in the same order as in the file.
+Cards keep the order of the file.
 
-### Set up the contact form
+### 📮 Connect the contact form
 
-The form in `contact.html` uses EmailJS. To receive messages in your own inbox:
+1. Create a free [EmailJS](https://www.emailjs.com/) account, an email service and a template.
+2. Use the template variables `{{from_name}}`, `{{email_id}}`, `{{message}}` and `{{to_name}}`.
+3. In `src/js/script.js`, put your public key in `emailjs.init("...")` and your service and template IDs in `emailjs.send(...)`.
 
-1. Create a free account at [emailjs.com](https://www.emailjs.com/), then add an email service and an email template.
-2. Use these variables in the template: `{{from_name}}`, `{{email_id}}`, `{{message}}`, `{{to_name}}`.
-3. In `src/js/script.js`, replace the public key in `emailjs.init("...")`, and the service and template IDs in `emailjs.send("service_...", "template_...", ...)`.
+### 🎨 Make it yours
 
-### Personalise it
+- 🖼 Photos: `src/images/iqbolshoh1.jpg` (home) and `src/images/iqbolshoh2.jpg` (about).
+- ✏️ Texts, social links and meta tags: the HTML pages.
+- 📇 Contact details: the `contact__info` block in `contact.html`.
+- 🎨 Colours and fonts: `src/css/`.
 
-- Photos: `src/images/iqbolshoh1.jpg` (home) and `src/images/iqbolshoh2.jpg` (about).
-- Texts, social links and meta tags: the HTML pages.
-- Contact details: the `contact__info` block in `contact.html`.
-- Colours and fonts: the CSS files in `src/css/`.
+## 🚀 Getting Started
 
-## 🛠️ Getting Started
-
-### Requirements
-
-- Any modern browser.
-- Any static web server. `portfolio.html` loads its data with `fetch()`, which doesn't work from `file://`, so opening the file by double-clicking it won't show the projects.
-- An internet connection for the CDNs (Google Fonts, Font Awesome, EmailJS).
-
-### 1️⃣ Clone the repository
+`portfolio.html` loads its data with `fetch()`, which browsers block on `file://`, so serve the folder over HTTP:
 
 ```bash
 git clone https://github.com/Iqbolshoh/personal-portfolio-website.git
 cd personal-portfolio-website
+python3 -m http.server 8000   # or: npx serve .   or: php -S localhost:8000
 ```
 
-### 2️⃣ Start a local server
+Then open <http://localhost:8000>. Google Fonts, Font Awesome and EmailJS load from CDNs, so you need an internet connection.
 
-```bash
-python3 -m http.server 8000
-# or
-npx serve .
-# or
-php -S localhost:8000
-```
+**Deploy** by uploading the folder to any static host (GitHub Pages, Netlify, Vercel, shared hosting). On Apache, `.htaccess` turns on the custom 404 page.
 
-### 3️⃣ Open it in your browser
-
-<http://localhost:8000>
-
-### Deploying
-
-Upload the folder to any static host, such as GitHub Pages, Netlify, Vercel or shared hosting. On Apache, the included `.htaccess` turns on the custom 404 page.
-
-## 📂 Project Structure
+## 🗂 Structure
 
 ```
 personal-portfolio-website/
-├── index.html               # Home page
-├── about.html               # About page
-├── portfolio.html           # Portfolio grid, built from projects.json by an inline script
-├── contact.html             # Contact form and direct contact details
-├── 404.html                 # Custom "page not found" page (self-contained styles)
-├── .htaccess                # Apache: ErrorDocument 403/404 → /404.html
+├── index.html            # Home
+├── about.html            # About
+├── portfolio.html        # Project grid (inline script reads projects.json)
+├── contact.html          # Contact form + direct contacts
+├── 404.html              # Self-contained "page not found"
+├── .htaccess             # ErrorDocument 403/404 → /404.html
 ├── favicon.ico
 ├── src/
-│   ├── css/
-│   │   ├── header.css       # Header and navigation
-│   │   ├── home-about.css   # Home and About layout
-│   │   ├── social-icons.css # Round social buttons
-│   │   ├── portfolio.css    # Portfolio cards
-│   │   ├── contact.css      # Contact form and info
-│   │   └── style.css        # Older shared styles (not linked by any page)
+│   ├── css/              # header, home-about, social-icons, portfolio, contact
 │   ├── js/
-│   │   ├── projects.json    # Portfolio data
-│   │   └── script.js        # EmailJS contact form logic
-│   └── images/
-│       ├── iqbolshoh1.jpg   # Home photo
-│       ├── iqbolshoh2.jpg   # About photo
-│       ├── banner.png
-│       └── projects/        # Portfolio preview images
-├── screenshots/             # Images used in this README
+│   │   ├── projects.json # Portfolio data
+│   │   └── script.js     # EmailJS contact form logic
+│   └── images/           # Photos, banner and project previews
+├── screenshots/          # Images used in this README
 └── LICENSE
 ```
 
-## 🖥 Technologies Used
+## 🛠 Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -163,31 +148,26 @@ personal-portfolio-website/
 ![EmailJS](https://img.shields.io/badge/EmailJS-FF6C37?style=for-the-badge)
 ![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
 ![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
 
 ## 🤝 Contributing
 
-Contributions are welcome! Some ideas:
+Ideas that would make it better:
 
-- a dark mode toggle that remembers the choice;
-- a hamburger menu for small phones;
-- a skills and experience timeline on the About page;
-- tags and a filter (PHP, JavaScript, Laravel…) on the portfolio grid;
-- a spam check (honeypot or reCAPTCHA) for the contact form;
-- WebP preview images for faster loading.
+- 🌙 a dark mode toggle that remembers the choice;
+- 🍔 a hamburger menu for small phones;
+- 🏷 tags and a filter (PHP, JavaScript, Laravel…) on the project grid;
+- 🛡 a honeypot spam check on the contact form;
+- 🖼 WebP preview images for faster loading.
 
-1. Fork the repository.
-2. Create a branch: `git checkout -b feature/my-idea`.
-3. Commit your changes: `git commit -m "Add my idea"`.
-4. Push the branch and open a pull request.
+Fork the repo, create a branch (`git checkout -b feature/my-idea`), commit, push and open a pull request.
 
-## 📜 License
+## 📄 License
 
-This project is open-source and available under the [MIT License](./LICENSE).
+Released under the [MIT License](./LICENSE).
 
 ## 📬 Connect with Me
 
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
+💬 I love meeting new people and talking about tech, business and creative ideas. Let's connect!
 
 <div align="center">
 
