@@ -1,4 +1,4 @@
-# 💼 Personal Portfolio Website
+# 💼 JavaScript Personal Portfolio
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -109,8 +109,8 @@ Cards keep the order of the file.
 `portfolio.html` loads its data with `fetch()`, which browsers block on `file://`, so serve the folder over HTTP:
 
 ```bash
-git clone https://github.com/Iqbolshoh/personal-portfolio-website.git
-cd personal-portfolio-website
+git clone https://github.com/Iqbolshoh/javascript-personal-portfolio.git
+cd javascript-personal-portfolio
 python3 -m http.server 8000   # or: npx serve .   or: php -S localhost:8000
 ```
 
@@ -121,7 +121,7 @@ Then open <http://localhost:8000>. Google Fonts, Font Awesome and EmailJS load f
 ## 🗂 Structure
 
 ```
-personal-portfolio-website/
+javascript-personal-portfolio/
 ├── index.html            # Home
 ├── about.html            # About
 ├── portfolio.html        # Project grid (inline script reads projects.json)
