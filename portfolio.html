@@ -67,6 +67,7 @@
               const imgElement = document.createElement("img");
               imgElement.src = item.img;
               imgElement.alt = item.name;
+              imgElement.loading = "lazy";
               portfolioLink.appendChild(imgElement);
 
               const nameElement = document.createElement("div");
@@ -104,9 +105,13 @@
 
             portfolioGrid.appendChild(fragment);
           })
-          .catch((error) =>
-            console.error("Error loading the JSON file:", error)
-          );
+          .catch((error) => {
+            console.error("Error loading the JSON file:", error);
+            const message = document.createElement("p");
+            message.className = "portfolio-error";
+            message.textContent = "Sorry, the projects could not be loaded. Please refresh the page.";
+            document.querySelector(".portfolio-grid").appendChild(message);
+          });
       });
     </script>
   </body>
