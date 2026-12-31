@@ -69,12 +69,12 @@
         "name": "Travel site",
         "url": "https://travel-samarkand.netlify.app/",
         "img": "src/images/projects/travel_site.png",
-        "github": "https://github.com/Iqbolshoh/samarkand-travel-website"
+        "github": "https://github.com/Iqbolshoh/javascript-samarkand-travel"
     },
     {
         "name": "Form",
-        "url": "https://github.com/Iqbolshoh/html-css-form",
+        "url": "https://github.com/Iqbolshoh/html-login-form",
         "img": "src/images/projects/form.png",
-        "github": "https://github.com/Iqbolshoh/html-css-form"
+        "github": "https://github.com/Iqbolshoh/html-login-form"
     }
 ]
